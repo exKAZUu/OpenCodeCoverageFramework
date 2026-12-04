@@ -1,2 +1,5 @@
 # OpenCodeCoverageFramework
-OpenCodeCoverageFramework (OCCF), a multi-language test coverage framework. Its coverage measurement continues in the new UNICOEN: https://unicoen-demo.willbooster.workers.dev/
+
+OpenCodeCoverageFramework's coverage measurement continues in the new UNICOEN.
+
+Try it in your browser: https://unicoen-demo.exkazuu.workers.dev/
